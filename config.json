@@ -1,5 +1,5 @@
 {
-  "name": "Pudding -- your game title goes here",
-  "author": "Materializing Design -- the designers' name(s) go here",
-  "description": "A template GitHub Repository for you to generate repos from. Then in the builds folder add static html (other platforms go to itch.io and its devlogs) builds of your game. From repo settings, go to the Pages tab and select GitHub actions as the deploy mechanism it will automatically deploy the page for your repo on every push. For more instructions see the Readme.md."
+  "name": "Purrrfect Pizza",
+  "author": "Matt Bethancourt",
+  "description": "Purrrfect Pizza is a digital roll and write where you try to make perfect pizzas to please your picky patrons. It is an exploration in using procedural audio in a compelling way to communicate nuanced game-state to the player (such as subtle scoring changes via item placement)"
 }
